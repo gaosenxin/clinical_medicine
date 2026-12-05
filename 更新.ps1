@@ -1,4 +1,4 @@
-﻿# 将当前笔记推送到 GitHub；Vercel 会从 GitHub 自动构建网站。
+# 将当前笔记推送到 GitHub；Cloudflare Pages 会从 GitHub 自动构建网站。
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
 
@@ -97,7 +97,7 @@ try {
 
     Write-Host ""
     Write-Host "✅ 推送成功：$localHash" -ForegroundColor Green
-    Write-Host "Vercel 会从 GitHub 自动更新网站。" -ForegroundColor Green
+    Write-Host "Cloudflare Pages 会从 GitHub 自动更新网站。" -ForegroundColor Green
 }
 catch {
     Write-Host ""
@@ -108,3 +108,4 @@ catch {
 
 Write-Host ""
 Read-Host '按 Enter 关闭窗口' | Out-Null
+
